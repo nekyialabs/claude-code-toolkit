@@ -40,4 +40,5 @@ MIT. See [LICENSE](LICENSE).
 Built by [Nekyia Labs](https://nekyialabs.com).
 
 - Website: https://nekyialabs.com
+- Email: [hello@nekyialabs.com](mailto:hello@nekyialabs.com)
 - [Ko-fi](https://ko-fi.com/codependentai)
